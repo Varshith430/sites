@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Business Websites in 24 Hours · ₹150 | varshithh.dev</title>
+<meta name="description" content="A premium one-page website for your shop, salon, café or business in 24 hours for just ₹150. WhatsApp button, Google Maps, mobile friendly. Pay only after preview.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#141414;--gray:#6e6e73;--line:#e6e6e8;--paper:#f6f6f4;--white:#fff;
+    --night:#0b0d12;--night2:#12151c;--gold:#d2ab6f;--gold2:#e8c891;--wa:#25d366;
+    --serif:Fraunces,Georgia,serif;--sans:Inter,system-ui,-apple-system,sans-serif
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit;text-decoration:none} img{display:block;max-width:100%}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+
+  /* ---------- nav ---------- */
+  nav{position:fixed;top:0;left:0;right:0;z-index:40;transition:background .3s,box-shadow .3s}
+  nav.solid{background:rgba(246,246,244,.9);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+  nav .wrap{height:76px;display:flex;align-items:center;justify-content:space-between}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:18px}
+  .logo svg{width:26px;height:26px}
+  .menu{display:flex;gap:34px;font-size:15px;font-weight:500}
+  .menu a{position:relative}.menu a::after{content:"";position:absolute;left:0;right:100%;bottom:-6px;height:1.5px;background:var(--ink);transition:right .25s}.menu a:hover::after{right:0}
+  .nav-cta{display:inline-flex;align-items:center;gap:10px;border:1.5px solid var(--ink);padding:10px 18px;font-weight:700;font-size:14px;transition:background .2s,color .2s}
+  .nav-cta:hover{background:var(--ink);color:#fff}
+
+  /* ---------- hero: giant word + floating site cards ---------- */
+  .hero{position:relative;min-height:100vh;padding:120px 0 60px;overflow:hidden;background:var(--paper)}
+  .guides{position:absolute;inset:0;pointer-events:none;display:flex;justify-content:space-between;max-width:1240px;margin:0 auto;padding:0 28px}
+  .guides i{width:1px;background:rgba(0,0,0,.06)}
+  .giant{position:relative;z-index:1;font-weight:900;letter-spacing:-.075em;line-height:.8;font-size:min(19.5vw,300px);text-align:center;margin-top:min(9vw,120px);white-space:nowrap;user-select:none}
+  .floaters{position:absolute;inset:0;z-index:2;pointer-events:none;}
+  .fl{position:absolute;width:min(30vw,420px);border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 40px 70px -20px rgba(0,0,0,.35),0 10px 20px rgba(0,0,0,.08);animation:bob 7s ease-in-out infinite}
+  .fl .bar{height:22px;background:#eeeeec;display:flex;gap:5px;align-items:center;padding:0 10px}
+  .fl .bar i{width:7px;height:7px;border-radius:50%;background:#ff5f56}.fl .bar i:nth-child(2){background:#ffbd2e}.fl .bar i:nth-child(3){background:#27c93f}
+  .fl img{width:100%;aspect-ratio:1200/635;object-fit:cover}
+  .fc1{right:4%;top:64px;--r:rotate(-7deg);transform:var(--r);animation-delay:-1s}
+  .fc2{right:23%;top:620px;--r:rotate(4deg);transform:var(--r);animation-delay:-3s;width:min(22vw,320px)}
+  .fc3{right:4%;top:540px;--r:rotate(-3deg);transform:var(--r);animation-delay:-5s}
+  @keyframes bob{0%,100%{transform:var(--r) translateY(0)}50%{transform:var(--r) translateY(-18px)}}
+  .hero-low{position:relative;z-index:3;display:grid;grid-template-columns:200px 380px 1fr;gap:0 28px;margin-top:60px;align-items:start}
+  .price{font-weight:800;font-size:44px;letter-spacing:-.03em;line-height:1}
+  .price sup{font-size:20px;vertical-align:top;margin-right:2px}
+  .price small{display:block;font-size:13px;font-weight:500;color:var(--gray);letter-spacing:0;margin-top:8px}
+  .hero-low p{font-size:17px;color:#2a2a2d;margin-bottom:26px}
+  .btn-out{display:inline-flex;align-items:center;gap:26px;border:1.5px solid var(--ink);padding:15px 22px;font-weight:700;background:var(--paper);transition:background .2s,color .2s}
+  .btn-out:hover{background:var(--ink);color:#fff}
+  .btn-out span{transition:transform .2s}.btn-out:hover span{transform:translateX(4px)}
+  .tick{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:13px;color:var(--gray)}
+  .tick b{color:var(--ink);font-weight:600}
+
+  /* ---------- for who: logo-style strip ---------- */
+  .who{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+  .who .wrap{display:flex;align-items:center;gap:40px;padding-top:26px;padding-bottom:26px;overflow:auto}
+  .who small{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gray);white-space:nowrap}
+  .who span{display:flex;align-items:center;gap:8px;font-weight:600;color:#3a3a3e;white-space:nowrap}
+
+  /* ---------- samples: clean catalogue grid ---------- */
+  section{padding:110px 0}
+  .crumb{font-size:14px;color:var(--gray);margin-bottom:14px}
+  .h-serif{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.6vw,72px);letter-spacing:-.02em;line-height:1.02}
+  .h-serif em{font-style:italic;color:var(--gold)}
+  .head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+  .chips{display:flex;gap:10px;flex-wrap:wrap}
+  .chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:500}
+  .cat{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .item{background:#fff;border-radius:20px;overflow:hidden;border:1px solid var(--line);transition:transform .3s,box-shadow .3s}
+  .item:hover{transform:translateY(-6px);box-shadow:0 30px 60px -25px rgba(0,0,0,.25)}
+  .item .ph{position:relative;background:#efefed;padding:22px 22px 0}
+  .item .ph img{border-radius:12px 12px 0 0;box-shadow:0 -6px 30px rgba(0,0,0,.08);aspect-ratio:1200/635;object-fit:cover;width:100%}
+  .item .lab{position:absolute;top:16px;left:16px;background:#fff;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:500;box-shadow:0 4px 12px rgba(0,0,0,.06)}
+  .item .meta{display:flex;justify-content:space-between;align-items:center;padding:18px 22px}
+  .item .meta b{font-weight:600}.item .meta span{color:var(--gray);font-size:14px}
+
+  /* ---------- dark luxury block ---------- */
+  .lux{background:radial-gradient(1200px 600px at 80% 0%,#1b2130 0%,var(--night) 60%);color:#fff;position:relative;overflow:hidden}
+  .eyebrow{font-size:13px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+  .lux .h-serif{color:#fff}
+  .lux p.lead{color:rgba(255,255,255,.68);max-width:520px;font-size:17px;margin-top:20px}
+  .feat{display:grid;grid-template-columns:repeat(4,1fr);margin-top:60px;border:1px solid rgba(255,255,255,.1);border-radius:22px;background:rgba(255,255,255,.025);backdrop-filter:blur(6px)}
+  .feat div{display:flex;gap:16px;padding:28px 26px;border-left:1px solid rgba(255,255,255,.08)}
+  .feat div:first-child{border-left:0}
+  .ibox{flex:none;width:52px;height:52px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);display:grid;place-items:center;font-size:22px}
+  .feat h4{font-weight:600;font-size:16px;margin-bottom:4px}.feat p{color:rgba(255,255,255,.6);font-size:14px}
+  .lux-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+  .plan{border:1px solid rgba(210,171,111,.45);border-radius:26px;padding:38px;background:linear-gradient(160deg,rgba(210,171,111,.12),rgba(255,255,255,.02))}
+  .plan .amt{font-family:var(--serif);font-size:96px;line-height:1;color:var(--gold2)}
+  .plan .amt small{font-family:var(--sans);font-size:16px;color:rgba(255,255,255,.6)}
+  .plan ul{list-style:none;margin:24px 0 30px;display:grid;grid-template-columns:1fr 1fr;gap:10px 20px}
+  .plan li{position:relative;padding-left:26px;font-size:15px;color:rgba(255,255,255,.88)}
+  .plan li::before{content:"✦";position:absolute;left:0;color:var(--gold)}
+  .btn-gold{display:inline-flex;align-items:center;gap:22px;background:var(--gold);color:#141414;font-weight:700;padding:16px 26px;border-radius:6px;transition:background .2s,transform .2s}
+  .btn-gold:hover{background:var(--gold2);transform:translateY(-2px)}
+  .btn-ghost{display:inline-flex;align-items:center;gap:22px;border:1px solid rgba(255,255,255,.35);color:#fff;padding:15px 24px;border-radius:6px}
+  .addon{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+  .addon:last-child{border:0}.addon span{display:block;color:rgba(255,255,255,.55);font-size:13px}.addon b{color:var(--gold2);white-space:nowrap;font-weight:600}
+
+  /* ---------- steps ---------- */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink);margin-top:40px}
+  .step{padding:26px 26px 10px 0}
+  .step .n{font-family:var(--serif);font-size:56px;line-height:1;color:var(--gold)}
+  .step h4{font-size:18px;margin:14px 0 6px}.step p{color:var(--gray);font-size:15px}
+
+  /* ---------- order form ---------- */
+  .order{background:#fff;border-top:1px solid var(--line)}
+  .order-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px}
+  .order aside p{color:var(--gray);margin-top:18px;max-width:380px}
+  .order aside .wa-line{display:flex;align-items:center;gap:12px;margin-top:30px;font-weight:600}
+  .order aside .wa-line i{width:44px;height:44px;border-radius:50%;background:var(--wa);display:grid;place-items:center}
+  form{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:34px}
+  .f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:600;font-size:13px;margin:14px 0 6px;letter-spacing:.01em}
+  label em{font-style:normal;color:#c0392b}
+  input,select,textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1px solid #dcdcdf;border-radius:10px;background:#fff;outline:none;transition:border .15s,box-shadow .15s}
+  input:focus,select:focus,textarea:focus{border-color:var(--ink);box-shadow:0 0 0 3px rgba(0,0,0,.06)}
+  textarea{min-height:92px;resize:vertical}
+  .hint{font-size:13px;color:var(--gray);margin-top:10px}
+  .chk{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:13px;color:var(--gray);font-weight:500}
+  .chk input{width:auto;margin-top:3px}
+  .send{width:100%;margin-top:22px;display:flex;justify-content:center;align-items:center;gap:10px;background:var(--ink);color:#fff;border:0;border-radius:10px;padding:17px;font:inherit;font-weight:700;font-size:16px;cursor:pointer;transition:background .2s}
+  .send:hover{background:#000}
+  .err{color:#c0392b;font-size:14px;margin-top:10px;display:none;text-align:center}
+
+  /* ---------- faq + footer ---------- */
+  .faq{max-width:860px}
+  details{border-bottom:1px solid var(--line);padding:22px 0}
+  summary{font-weight:600;font-size:18px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-weight:400;font-size:24px;line-height:1;transition:transform .2s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{color:var(--gray);margin-top:10px;max-width:700px}
+  footer{background:var(--night);color:rgba(255,255,255,.6);padding:70px 0 110px}
+  footer .big{font-family:var(--serif);font-size:clamp(34px,5vw,60px);color:#fff;line-height:1.05;margin-bottom:26px}
+  footer .big em{color:var(--gold);font-style:italic}
+  footer .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.1);padding-top:24px;margin-top:40px;font-size:14px}
+
+  .float{position:fixed;right:20px;bottom:20px;z-index:50;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px rgba(37,211,102,.45);transition:transform .2s}
+  .float:hover{transform:scale(1.06)}
+  .float svg,.wa-line svg{width:30px;height:30px;fill:#fff}
+  .wa-line svg{width:22px;height:22px}
+
+  .rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+  .rv.in{opacity:1;transform:none}
+  .giant{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes rise{from{transform:translateY(40px)}to{transform:none}}
+
+  @media (max-width:1000px){
+    .menu{display:none}
+    .hero-low{grid-template-columns:1fr;gap:22px;margin-top:30px}
+    .floaters{position:relative;inset:auto;height:56vw;margin-top:3vw}
+    .fl{width:52vw}.fc1{right:4%;top:2vw}.fc2{right:auto;left:5%;top:14vw;width:46vw}.fc3{display:none}
+    .feat{grid-template-columns:1fr 1fr}.feat div:nth-child(3){border-left:0}.feat div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.08)}
+    .lux-grid,.order-grid{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 18px}.guides{display:none}
+    .hero{padding-top:100px;min-height:auto}
+    .giant{font-size:21vw;margin-top:34px}
+    .floaters{height:72vw;margin-top:9vw}
+    .fl{width:66vw}.fc1{right:2%;top:2vw}.fc2{left:2%;top:22vw;width:60vw}
+    .cat,.steps,.f2,.feat,.plan ul{grid-template-columns:1fr}
+    .feat div{border-left:0!important;border-top:1px solid rgba(255,255,255,.08)}.feat div:first-child{border-top:0}
+    section{padding:76px 0}form{padding:22px}.plan{padding:26px}.plan .amt{font-size:76px}
+    .nav-cta{padding:9px 14px;font-size:13px}
+  }
+  @media (prefers-reduced-motion:reduce){.fl{animation:none}.giant{animation:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<nav id="nav"><div class="wrap">
+  <a class="logo" href="#"><svg viewBox="0 0 26 26"><path d="M13 2 24 12H17l-4-3.6L9 12H2z" fill="#141414"/><path d="M13 11l11 10H17l-4-3.6L9 21H2z" fill="#141414"/></svg>varshithh.dev</a>
+  <div class="menu"><a href="#samples">Samples</a><a href="#pricing">Pricing</a><a href="#how">How it works</a><a href="#faq">FAQ</a></div>
+  <a class="nav-cta" href="#order">Order · ₹150 →</a>
+</div></nav>
+
+<header class="hero">
+  <div class="guides"><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <h1 class="giant" aria-label="websites"><span>w</span><span style="animation-delay:.04s">e</span><span style="animation-delay:.08s">b</span><span style="animation-delay:.12s">s</span><span style="animation-delay:.16s">i</span><span style="animation-delay:.2s">t</span><span style="animation-delay:.24s">e</span><span style="animation-delay:.28s">s</span></h1>
+  </div>
+  <div class="floaters" aria-hidden="true">
+    <div class="fl fc1"><div class="bar"><i></i><i></i><i></i></div><img src="img/sample-a.jpg" alt=""></div>
+    <div class="fl fc2"><div class="bar"><i></i><i></i><i></i></div><img src="img/sample-d.jpg" alt=""></div>
+    <div class="fl fc3"><div class="bar"><i></i><i></i><i></i></div><img src="img/sample-c.jpg" alt=""></div>
+  </div>
+  <div class="wrap">
+    <div class="hero-low">
+      <div class="price"><sup>₹</sup>150<small>one time · no hidden cost</small></div>
+      <div>
+        <p>A premium one-page website for your shop, salon, café or small business. Ready in 24 hours, with WhatsApp, call and Google Maps built in. You pay only after you see it.</p>
+        <a class="btn-out" href="#order">Order my website <span>→</span></a>
+        <div class="tick"><b>✓ Pay after preview</b><b>✓ Free hosting</b><b>✓ Ready in 24h</b></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="who"><div class="wrap">
+  <small>Made for</small>
+  <span>☕ Cafés</span><span>💈 Salons</span><span>📚 Tuitions</span><span>🏋️ Gyms</span><span>🛍️ Shops</span><span>🎂 Bakeries</span><span>🩺 Clinics</span><span>📸 Photographers</span>
+</div></div>
+
+<section id="samples"><div class="wrap">
+  <div class="head-row">
+    <div><div class="crumb">Home / Samples</div><h2 class="h-serif rv">Real <em>samples</em></h2></div>
+    <div class="chips rv"><span class="chip">Café</span><span class="chip">Tea shop</span><span class="chip">Made with AI</span><span class="chip">Mobile-first</span></div>
+  </div>
+  <div class="cat">
+    <a class="item rv" href="#order"><div class="ph"><span class="lab">Tea shop · Warm</span><img src="img/sample-d.jpg" alt="Sample tea shop website" loading="lazy"></div><div class="meta"><b>Ravi's Tea Point</b><span>Demo · from our template</span></div></a>
+    <a class="item rv" href="#order"><div class="ph"><span class="lab">Café · Dark</span><img src="img/sample-a.jpg" alt="Sample dark café website" loading="lazy"></div><div class="meta"><b>Deccan Roast</b><span>Sample · Hyderabad</span></div></a>
+    <a class="item rv" href="#order"><div class="ph"><span class="lab">Café · Cream</span><img src="img/sample-b.jpg" alt="Sample cream café website" loading="lazy"></div><div class="meta"><b>Deccan Bean</b><span>Sample · Hyderabad</span></div></a>
+    <a class="item rv" href="#order"><div class="ph"><span class="lab">Café · Classic</span><img src="img/sample-c.jpg" alt="Sample classic café website" loading="lazy"></div><div class="meta"><b>Brewhaus</b><span>Sample · Hyderabad</span></div></a>
+  </div>
+</div></section>
+
+<section class="lux" id="pricing"><div class="wrap">
+  <div class="lux-grid">
+    <div class="rv">
+      <div class="eyebrow">We build your first impression.</div>
+      <h2 class="h-serif">Look like a big brand.<br><em>Pay like a small shop.</em></h2>
+      <p class="lead">Most customers search online before they visit. A clean, fast website makes them trust you, and lets them message you in one tap.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:30px">
+        <a class="btn-gold" href="#order">Order for ₹150 <span>→</span></a>
+        <a class="btn-ghost" href="#samples">See samples <span>→</span></a>
+      </div>
+    </div>
+    <div class="plan rv">
+      <div class="eyebrow" style="margin-bottom:8px">One-page website</div>
+      <div class="amt">₹150 <small>one time</small></div>
+      <ul>
+        <li>Mobile-first design</li><li>WhatsApp + call buttons</li><li>Google Maps location</li><li>Menu / services with ₹</li>
+        <li>Up to 6 photos</li><li>Free hosting + link</li><li>Ready in 24 hours</li><li>1 free change round</li>
+      </ul>
+      <div class="addon"><div>Your own domain setup<span>like yourshop.in · domain ₹500–900/yr paid by you</span></div><b>+ ₹299</b></div>
+      <div class="addon"><div>3–5 page website<span>services, gallery, contact pages</span></div><b>₹999</b></div>
+      <div class="addon"><div>Extra change round</div><b>₹50</b></div>
+      <div class="addon"><div>Monthly updates<span>new prices, offers and photos</span></div><b>₹99/mo</b></div>
+    </div>
+  </div>
+  <div class="feat rv">
+    <div><span class="ibox">📱</span><div><h4>Mobile-first</h4><p>Looks premium on every phone.</p></div></div>
+    <div><span class="ibox">💬</span><div><h4>One-tap contact</h4><p>WhatsApp and call buttons.</p></div></div>
+    <div><span class="ibox">📍</span><div><h4>Easy to find</h4><p>Google Maps and directions.</p></div></div>
+    <div><span class="ibox">⚡</span><div><h4>Fast delivery</h4><p>Preview within 24 hours.</p></div></div>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="eyebrow rv">How it works</div>
+  <h2 class="h-serif rv">Four simple steps. <em>No tech talk.</em></h2>
+  <div class="steps">
+    <div class="step rv"><div class="n">01</div><h4>Fill the form</h4><p>Your business details, in 2 minutes. It opens WhatsApp.</p></div>
+    <div class="step rv"><div class="n">02</div><h4>Send photos</h4><p>Share your logo and photos in the same chat.</p></div>
+    <div class="step rv"><div class="n">03</div><h4>See your preview</h4><p>Get a preview link of your website within 24 hours.</p></div>
+    <div class="step rv"><div class="n">04</div><h4>Pay & go live</h4><p>Like it? Pay ₹150 by UPI and it goes live.</p></div>
+  </div>
+</div></section>
+
+<section class="order" id="order"><div class="wrap order-grid">
+  <aside class="rv">
+    <div class="eyebrow">Order now</div>
+    <h2 class="h-serif">Let's build <em>your</em> website.</h2>
+    <p>Fill in your details. When you tap send, WhatsApp opens with everything filled in. Just press send, and then share your photos.</p>
+    <a class="wa-line" id="wa-line" href="#" target="_blank" rel="noopener"><i><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm6 15.5c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.3c.2.2 2.3 3.5 5.6 4.9 2.8 1.1 3.3.9 3.9.8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></i>Questions? Chat on WhatsApp</a>
+  </aside>
+  <form id="f" class="rv" novalidate>
+    <div class="f2">
+      <div><label>Your name <em>*</em></label><input name="name" required placeholder="Ravi Kumar"></div>
+      <div><label>Your WhatsApp number <em>*</em></label><input name="phone" required inputmode="tel" placeholder="98765 43210"></div>
+    </div>
+    <div class="f2">
+      <div><label>Business name <em>*</em></label><input name="biz" required placeholder="Ravi's Tea Point"></div>
+      <div><label>Type of business <em>*</em></label>
+        <select name="type" required>
+          <option value="">Choose…</option>
+          <option>Café / Tea shop / Restaurant</option><option>Salon / Beauty parlour</option><option>Tuition / Coaching</option>
+          <option>Gym / Fitness</option><option>Shop / Store</option><option>Bakery / Home food</option>
+          <option>Clinic / Doctor</option><option>Photographer / Freelancer</option><option>Other</option>
+        </select></div>
+    </div>
+    <label>Services or menu with prices <em>*</em></label>
+    <textarea name="services" required placeholder="Haircut – ₹150&#10;Beard trim – ₹80&#10;Facial – ₹400"></textarea>
+    <label>Shop address (for Google Maps)</label>
+    <input name="address" placeholder="Shop 12, Main Road, Kukatpally, Hyderabad">
+    <div class="f2">
+      <div><label>Opening hours</label><input name="hours" placeholder="Mon–Sat, 9 AM – 9 PM"></div>
+      <div><label>Instagram / Facebook link</label><input name="social" placeholder="instagram.com/yourshop"></div>
+    </div>
+    <div class="f2">
+      <div><label>Favourite colours</label><input name="colors" placeholder="Black and gold"></div>
+      <div><label>Add-ons</label>
+        <select name="addon"><option>No add-on, just ₹150</option><option>+ Own domain setup (₹299)</option><option>3–5 page website (₹999)</option><option>Monthly updates (₹99/mo)</option></select></div>
+    </div>
+    <label>Anything else?</label>
+    <textarea name="notes" placeholder="Tagline, offers, what makes you special…"></textarea>
+    <p class="hint">📸 After sending, share your logo and photos in the same WhatsApp chat.</p>
+    <label class="chk"><input type="checkbox" name="ok" required> I own these photos and details, or have permission to use them.</label>
+    <button class="send" type="submit">Send my order on WhatsApp →</button>
+    <p class="err" id="err">Please fill the fields marked * and tick the box.</p>
+  </form>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="eyebrow rv">Questions</div>
+  <h2 class="h-serif rv" style="margin-bottom:24px">Good to <em>know</em>.</h2>
+  <div class="faq">
+    <details><summary>Is it really just ₹150?</summary><p>Yes. ₹150 for a complete one-page website with free hosting. There are no hidden charges. Add-ons are optional.</p></details>
+    <details><summary>When do I pay?</summary><p>Only after you see your preview and like it. Then you pay ₹150 by UPI (GPay, PhonePe or Paytm) and the website goes live.</p></details>
+    <details><summary>Do I get my own .com or .in name?</summary><p>The ₹150 plan comes with a free link. If you want your own name like yourshop.in, choose the domain add-on: we set it up for ₹299 and you pay the yearly domain cost (about ₹500–900).</p></details>
+    <details><summary>Can I change things later?</summary><p>One round of changes is free. After that, each extra round is ₹50, or choose monthly updates for ₹99 a month.</p></details>
+    <details><summary>I don't have good photos. What now?</summary><p>No problem. We can use free, licensed stock photos that match your business.</p></details>
+    <details><summary>Will it work on phones?</summary><p>Yes. Every website is designed for phones first, because most of your customers will open it on a phone.</p></details>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="big">Your business deserves<br>a <em>beautiful</em> website.</div>
+  <a class="btn-gold" href="#order">Order for ₹150 <span>→</span></a>
+  <div class="row"><span>© varshithh.dev · Websites for small businesses, made with AI</span><a href="https://instagram.com/varshithh.dev" target="_blank" rel="noopener" style="color:var(--gold)">Instagram @varshithh.dev</a></div>
+</div></footer>
+
+<a class="float" id="wa-float" href="#" aria-label="Chat on WhatsApp" target="_blank" rel="noopener">
+  <svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm6 15.5c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.3c.2.2 2.3 3.5 5.6 4.9 2.8 1.1 3.3.9 3.9.8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<script>
+  // ===== YOUR WHATSAPP NUMBER (country code + number, no + or spaces) =====
+  const MY_WHATSAPP = "916301040216";
+  // =========================================================================
+  const wa = (text) => `https://wa.me/${MY_WHATSAPP}?text=${encodeURIComponent(text)}`;
+  const hello = wa("Hi! I want a website for my business (₹150 plan).");
+  document.getElementById('wa-float').href = hello; document.getElementById('wa-line').href = hello;
+
+  document.getElementById('f').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(e.target));
+    const ok = ['name', 'phone', 'biz', 'type', 'services'].every(k => (d[k] || '').trim()) && d.ok === 'on';
+    document.getElementById('err').style.display = ok ? 'none' : 'block';
+    if (!ok) return;
+    const lines = [
+      "🆕 *New website order*",
+      `👤 Name: ${d.name}`, `📞 WhatsApp: ${d.phone}`,
+      `🏪 Business: ${d.biz}`, `📂 Type: ${d.type}`,
+      `🧾 Services / prices:\n${d.services}`,
+      d.address && `📍 Address: ${d.address}`, d.hours && `🕘 Hours: ${d.hours}`,
+      d.social && `🔗 Social: ${d.social}`, d.colors && `🎨 Colours: ${d.colors}`,
+      `➕ Add-on: ${d.addon}`, d.notes && `📝 Notes: ${d.notes}`,
+      "📸 I will send my logo and photos next."
+    ].filter(Boolean);
+    window.open(wa(lines.join("\n")), '_blank');
+  });
+
+  const nav = document.getElementById('nav'); const onS = () => nav.classList.toggle('solid', scrollY > 30); onS(); addEventListener('scroll', onS, { passive: true });
+  const io = new IntersectionObserver((es) => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { threshold: .12 });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
